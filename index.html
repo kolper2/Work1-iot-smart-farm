@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IoT Smart Farm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar"></div>
+<header class="head">
+  <a href="#/" class="brand">
+    <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#45bd85"/><path d="M12 31c0-10 6-17 20-18 0 12-7 19-17 19-1 0-2 0-3-1z" fill="#fff"/><path d="M13 31c5-6 9-10 15-14" stroke="#45bd85" stroke-width="2" fill="none"/></svg>
+    <span>IoT Smart Farm</span>
+  </a>
+  <div class="info">
+    <div><b>ระบบฟาร์มอัจฉริยะ</b><br><span class="mute">ควบคุมด้วยบอร์ด ESP32</span></div>
+    <div><b>ติดตามข้อมูล</b><br><span class="mute">ได้ตลอด 24 ชั่วโมง</span></div>
+  </div>
+</header>
+<nav id="nav" class="navbar"><a href="#/" data-p="home">หน้าหลัก</a><a href="#/create" data-p="create">สร้างฟาร์ม</a><a href="#/data" data-p="data">แสดงผลข้อมูล</a></nav>
+
+<div id="cover" hidden>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>SMART FARM</h1>
+      <p class="sub">ดูแลโรงเรือนให้อัจฉริยะ ด้วยข้อมูลจากเซนเซอร์</p>
+      <a class="herobtn" href="#/data">ดูข้อมูลฟาร์ม</a>
+    </div>
+  </section>
+  <section class="features">
+    <div><h3>ตรวจวัดสภาพอากาศ</h3><p>บันทึกอุณหภูมิ ความชื้น และความเข้มแสงจากเซนเซอร์ DHT22 และ LDR ในแต่ละโรงเรือน</p></div>
+    <div><h3>ควบคุมอุปกรณ์</h3><p>เก็บประวัติการเปิด-ปิดไฟ LED และปั๊มน้ำ ทั้งโหมดอัตโนมัติและโหมดหมุน VR เอง</p></div>
+    <div><h3>ดูย้อนหลังได้</h3><p>ตรวจสอบค่าที่บันทึกไว้ทุกช่วงเวลา เพื่อวางแผนการปลูกพืชได้แม่นยำขึ้น</p></div>
+  </section>
+</div>
+
+<main id="app"></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

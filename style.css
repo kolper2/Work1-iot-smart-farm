@@ -1,0 +1,52 @@
+:root{--bg:#fff;--soft:#f4f8f5;--card:#fff;--ink:#2b3340;--mute:#74808a;--g:#45bd85;--gd:#2f9e6b;--g2:#e3f5ec;--navy:#1d2a4d;--line:#e1e8e3;--warn:#c0561b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--soft);color:var(--ink);font:16px/1.6 "Noto Sans Thai","Sarabun",system-ui,sans-serif}
+.topbar{height:26px;background:var(--g)}
+.head{background:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px max(16px,calc((100% - 1040px)/2))}
+.brand{display:flex;align-items:center;gap:10px;font-size:1.5rem;font-weight:700;color:var(--gd);text-decoration:none}
+.info{display:flex;gap:28px;font-size:.9rem;line-height:1.35}
+.navbar{background:var(--navy);display:flex;gap:6px;justify-content:center;padding:10px 16px;flex-wrap:wrap}
+.navbar a{padding:5px 18px;border-radius:99px;color:#fff;text-decoration:none;font-size:.95rem}
+.navbar a:hover{background:rgba(255,255,255,.14)}
+.navbar a.on{background:#fff;color:var(--navy);font-weight:600}
+.navbar a:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.hero{min-height:300px;display:flex;align-items:center;padding:40px max(24px,calc((100% - 1040px)/2));
+ background:linear-gradient(90deg,rgba(15,40,28,.82),rgba(15,40,28,.25)),url("hero.jpg") center/cover,linear-gradient(135deg,#2e7d55,#8ccf9f);color:#fff}
+.hero h1{font-size:clamp(2.2rem,7vw,3.6rem);margin:0;letter-spacing:.02em;line-height:1.1}
+.sub{margin:6px 0 18px;font-size:1.15rem;opacity:.95}
+.herobtn{display:inline-block;background:var(--navy);color:#fff;padding:8px 22px;border-radius:4px;text-decoration:none;font-size:.9rem}
+.herobtn:hover{background:#2a3b66}
+.herobtn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.features{background:var(--g);color:#fff;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding:26px max(24px,calc((100% - 1040px)/2))}
+.features h3{margin:0 0 4px;font-size:1.05rem}.features p{margin:0;font-size:.88rem;opacity:.95}
+main{max-width:1040px;margin:0 auto;padding:28px 16px 64px}
+.welcome{text-align:center;max-width:720px;margin:8px auto 32px}
+.welcome h2{color:var(--gd);font-size:1.7rem;margin:0 0 8px}
+.welcome p{margin:0;color:var(--mute)}
+h1{margin:0 0 16px;font-size:1.6rem} h2{margin:28px 0 10px;font-size:1.15rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+a.card{color:inherit;text-decoration:none} a.card:hover{border-color:var(--g)}
+.card h3{margin:0 0 4px}.mute{color:var(--mute);font-size:.9rem}
+.empty{text-align:center;padding:48px 16px}
+.btn{display:inline-block;background:var(--g);color:#fff;border:0;border-radius:6px;padding:9px 18px;font:inherit;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--gd)}
+.btn.alt{background:var(--g2);color:var(--gd)} .btn.danger{background:var(--warn)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+label{display:block;font-size:.9rem;color:var(--mute);margin-bottom:10px}
+input,select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font:inherit}
+.pick{width:auto;min-width:200px}
+.form2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.dev{display:grid;grid-template-columns:2fr 1.2fr 1.2fr 1.5fr auto;gap:8px;align-items:end;margin-bottom:8px}
+.dev label{margin:0}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--soft)}
+.tag{padding:2px 9px;border-radius:99px;background:var(--g2);color:var(--gd);font-size:.82rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px}
+.stat b{display:block;font-size:1.6rem;color:var(--gd)}
+.msg{color:var(--warn);margin:10px 0}
+@media(max-width:640px){.form2,.dev{grid-template-columns:1fr}.info{display:none}}
